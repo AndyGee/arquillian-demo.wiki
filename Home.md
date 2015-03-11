@@ -1,10 +1,10 @@
 # @RunWith(Arquillian.class) - "Production Near" JavaEE Testing
 
 ### Summary 
-Arquillian driven testing and the advantages this brings in regards to ensuring application stability is becoming more widely known. If you are not already using Arquillian then you are likely to be testing yourself, rather than your application. Production far
+Arquillian driven testing, and the advantages it brings in regards to ensuring application stability, is becoming more widely known. If you are not already using Arquillian then you are likely to be testing yourself rather than your application. If you are, then you might be interested in something new - Arquillian meets Docker!
 
 ### Type of talk 
-Java, Technical
+Java, Technical - Testing JavaEE Applications.
 
 ### Audience level
 Beginner to intermediate JavaEE developers.
@@ -13,4 +13,4 @@ Beginner to intermediate JavaEE developers.
 Slides and Code
 
 ### Abstract
-Arquillian driven testing and the advantages this brings in regards to ensuring application stability
+Arquillian driven testing is fast becoming a de-facto standard for testing JavaEE applications. 
